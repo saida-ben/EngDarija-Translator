@@ -1,0 +1,5 @@
+com\translator\resource\GeminiService.class
+com\translator\service\TranslatorResource.class
+com\translator\model\TranslationRequest.class
+com\translator\config\CORSFilter.class
+com\translator\model\TranslationResponse.class
