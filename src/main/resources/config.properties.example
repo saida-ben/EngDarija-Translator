@@ -1,0 +1,7 @@
+
+# Crée le fichier template (exemple)
+cat > src/main/resources/config.properties.example << 'EOF'
+# Configuration file template
+# Copy this to config.properties and add your API keys
+
+groq.api.key=YOUR_GROQ_API_KEY_HERE
